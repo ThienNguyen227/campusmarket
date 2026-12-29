@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusMarket - Buy and Sell on Campus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <h1>CampusMarket</h1>
+        <p>Buy and sell on campus</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="#listings">All Listings</a></li>
+            <li><a href="#electronics">Electronics</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Product Listings -->
+        <section id="listings" aria-labelledby="listings-heading">
+
+            <h2 id="listings-heading">Listings on campus</h2>
+            
+            <section id="electronics" aria-labelledby="electronics-heading">
+
+                <h3 id="electronics-heading">Electronics</h3>
+
+                <ul class="listing-grid">
+
+                    <!-- Product 1: iPhone 17 Pro Max -->
+                    <li>
+                        <article class="listing-card">
+
+                            <img
+                                src="../shared/assets/images/iphone-17-pro-max.jpg"
+                                alt="Apple iPhone 17 Pro Max"
+                            >
+
+                            <div class="listing-info">
+                                <h4>iPhone 17 Pro Max</h4>
+
+                                <p class="listing-price">
+                                    12,500,000 VND
+                                </p>
+
+                                <p class="listing-seller">
+                                    Seller: Nguyen Van A
+                                </p>
+
+                                <a href="#post-listing" class="listing-link">
+                                    Contact seller
+                                </a>
+                            </div>
+
+                        </article>
+                    </li>
+
+                    <!-- Product 2: iPhone 17 Pro -->
+                    <li>
+                        <article class="listing-card">
+
+                            <img
+                                src="../shared/assets/images/iphone-17-pro.jpg"
+                                alt="Apple iPhone 17 Pro"
+                            >
+
+                            <div class="listing-info">
+                                <h4>iPhone 17 Pro</h4>
+
+                                <p class="listing-price">
+                                    11,500,000 VND
+                                </p>
+
+                                <p class="listing-seller">
+                                    Seller: Tran Van B
+                                </p>
+
+                                <a href="#post-listing" class="listing-link">
+                                    Contact seller
+                                </a>
+                            </div>
+
+                        </article>
+                    </li>
+
+                </ul>
+
+            </section>
+
+        </section>
+
+        <!-- Post a Listing Form -->
+        <section
+            id="post-listing"
+            aria-labelledby="post-heading"
+            class="post-section"
+        >
+
+            <h2 id="post-heading">Post a Listing</h2>
+
+            <form action="#" method="get" class="listing-form">
+
+                <!-- Product Title -->
+                <p class="form-group">
+                    <label for="title">Product Title</label>
+
+                    <input
+                        id="title"
+                        name="title"
+                        type="text"
+                        required
+                        minlength="5"
+                        maxlength="80"
+                        placeholder="Enter product name"
+                    >
+                </p>
+
+                <!-- Product Price -->
+                <p class="form-group">
+                    <label for="price">Price (VND)</label>
+
+                    <input
+                        id="price"
+                        name="price"
+                        type="number"
+                        required
+                        min="0"
+                        step="1000"
+                        placeholder="Enter product price"
+                    >
+                </p>
+
+                <!-- Product Category -->
+                <p class="form-group">
+                    <label for="category">Category</label>
+
+                    <select id="category" name="category" required>
+                        <option value="">Choose a category</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="books">Books</option>
+                        <option value="fashion">Fashion</option>
+                    </select>
+                </p>
+
+                <!-- Product Description -->
+                <p class="form-group">
+                    <label for="description">Description</label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        required
+                        minlength="10"
+                        placeholder="Describe your product"
+                    ></textarea>
+                </p>
+
+                <!-- Contact Email -->
+                <p class="form-group">
+                    <label for="email">Contact Email</label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        required
+                        autocomplete="email"
+                        placeholder="example@email.com"
+                    >
+                </p>
+
+                <!-- Submit Button -->
+                <button type="submit">Post Listing</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 CampusMarket. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

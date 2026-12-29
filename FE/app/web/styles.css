@@ -1,0 +1,252 @@
+/* ========================================
+   1. DESIGN TOKENS
+======================================== */
+
+:root {
+    --ink: #16191f;
+    --muted: #6b7484;
+    --surface: #ffffff;
+    --brand: #0d7490;
+
+    --radius: 10px;
+
+    --space-2: 0.5rem;
+    --space-4: 1rem;
+
+    --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+
+/* ========================================
+   2. GLOBAL STYLES
+======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: var(--space-4);
+
+    background: var(--surface);
+    color: var(--ink);
+
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--brand);
+}
+
+
+/* ========================================
+   3. HEADER
+======================================== */
+
+.site-header {
+    padding: var(--space-4);
+    text-align: center;
+}
+
+.site-header h1 {
+    margin-bottom: var(--space-2);
+}
+
+.site-header p {
+    margin-top: 0;
+    color: var(--muted);
+}
+
+
+/* ========================================
+   4. NAVIGATION
+======================================== */
+
+.site-nav {
+    border-block: 1px solid var(--muted);
+    padding: var(--space-2);
+}
+
+.site-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.site-nav a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   5. PRODUCT LISTINGS
+======================================== */
+
+#listings {
+    padding: var(--space-4) 0;
+}
+
+#electronics h3 {
+    margin-bottom: var(--space-4);
+}
+
+.listing-grid {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.listing-grid li {
+    margin-bottom: var(--space-4);
+}
+
+.listing-card {
+    max-width: 360px;
+    overflow: hidden;
+
+    background: var(--surface);
+    border: 1px solid var(--muted);
+    border-radius: var(--radius);
+}
+
+.listing-card img {
+    display: block;
+
+    width: 100%;
+    height: 240px;
+
+    object-fit: contain;
+    padding: var(--space-4);
+}
+
+.listing-info {
+    padding: var(--space-4);
+}
+
+.listing-info h4 {
+    margin-top: 0;
+    margin-bottom: var(--space-2);
+}
+
+.listing-price {
+    color: var(--brand);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.listing-seller {
+    color: var(--muted);
+}
+
+.listing-link {
+    display: inline-block;
+    padding: var(--space-2) var(--space-4);
+
+    border-radius: var(--radius);
+
+    background: var(--brand);
+    color: var(--surface);
+
+    text-decoration: none;
+}
+
+.listing-link:hover {
+    opacity: 0.85;
+}
+
+
+/* ========================================
+   6. POST LISTING FORM
+======================================== */
+
+.post-section {
+    max-width: 500px;
+    margin-top: 2rem;
+    padding: var(--space-4);
+
+    border: 1px solid var(--muted);
+    border-radius: var(--radius);
+}
+
+.listing-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+
+    margin: 0;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: var(--space-2);
+
+    border: 1px solid var(--muted);
+    border-radius: var(--radius);
+
+    font: inherit;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.listing-form button {
+    padding: var(--space-2);
+
+    border: none;
+    border-radius: var(--radius);
+
+    background: var(--brand);
+    color: var(--surface);
+
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   7. FOOTER
+======================================== */
+
+.site-footer {
+    margin-top: 2rem;
+    padding: var(--space-4);
+
+    color: var(--muted);
+    text-align: center;
+}
+
+
+/* ========================================
+   8. KEYBOARD ACCESSIBILITY
+======================================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+}
